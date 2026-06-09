@@ -13,25 +13,28 @@
 
 ## Key Insights
 
-Identifies major spending categories.
-Tracks monthly financial trends.
-Compares income against expenses.
-Monitors savings growth over time.
-Helps support data-driven financial decisions.
+*Identifies major spending categories.
+*Tracks monthly financial trends.
+*Compares income against expenses.
+*Monitors savings growth over time.
+*Helps support data-driven financial decisions.
 
 ## Tools Used
 
-Microsoft Power BI
-Power Query
-DAX (Data Analysis Expressions)
-Microsoft Excel / CSV Dataset
+*Microsoft Power BI
+*Power Query
+*DAX (Data Analysis Expressions)
+*Microsoft Excel / CSV Dataset
 
 ## Skills Demonstrated
 
-Data Cleaning
-Data Modeling
-Data Visualization
-Dashboard Design
-KPI Development
-Business Intelligence Reporting
-Analytical Thinking
+*Data Cleaning
+*Data Modeling
+*Data Visualization
+*Dashboard Design
+*KPI Development
+*Business Intelligence Reporting
+*Analytical Thinking
+
+## screenshot/Dashboard
+https://github.com/palpari181-boop/Financial_Health_Dashboard/blob/68ada1acfbdb4813626b92fa4675ba49b2c21339/screenshot.png
